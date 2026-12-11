@@ -3,49 +3,161 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MyOS - Скачать операционную систему</title>
+    <title>MyOS - Операционная система</title>
     <style>
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Arial, sans-serif;
             background: #0d1117;
             color: #c9d1d9;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .hero {
+            background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+            padding: 80px 20px;
             text-align: center;
-            padding: 50px;
         }
         .container {
-            max-width: 800px;
+            max-width: 1100px;
             margin: 0 auto;
-            background: #161b22;
-            padding: 40px;
-            border-radius: 10px;
-            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            padding: 0 20px;
         }
-        h1 { color: #58a6ff; }
-        .price { font-size: 2em; color: #3fb950; margin: 20px 0; }
+        h1 {
+            font-size: 3.5em;
+            color: #58a6ff;
+            margin: 0 0 20px;
+        }
+        .subtitle {
+            font-size: 1.4em;
+            color: #8b949e;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        .price {
+            font-size: 2.5em;
+            color: #3fb950;
+            margin: 20px 0;
+            font-weight: bold;
+        }
         .btn {
             background: #238636;
             color: white;
-            padding: 15px 30px;
+            padding: 16px 36px;
             font-size: 1.2em;
             border: none;
-            border-radius: 5px;
+            border-radius: 6px;
             cursor: pointer;
             text-decoration: none;
             display: inline-block;
+            transition: background 0.2s;
         }
         .btn:hover { background: #2ea043; }
-        .note { margin-top: 30px; font-size: 0.9em; color: #8b949e; }
+        .section {
+            padding: 60px 20px;
+            background: #161b22;
+        }
+        .section:nth-child(even) {
+            background: #0d1117;
+        }
+        h2 {
+            color: #58a6ff;
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 40px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+        .feature {
+            background: #21262d;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #30363d;
+        }
+        .feature h3 {
+            color: #3fb950;
+            margin-top: 0;
+        }
+        .note {
+            text-align: center;
+            margin-top: 40px;
+            color: #8b949e;
+            font-size: 0.95em;
+        }
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #0d1117;
+            color: #8b949e;
+            font-size: 0.9em;
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1>MyOS</h1>
-        <p>Простая учебная операционная система с оболочкой.</p>
-        <p>Версия 0.1 — минимальное ядро + интерактивный shell.</p>
-        <div class="price">$9.99</div>
-        <a href="https://github.com/maxfaktorovich-pixel/MyOS" class="btn">Скачать исходный код</a>
-        <p class="note">Это ранняя версия. Полноценная ОС ещё в разработке.<br>
-        Для запуска нужен QEMU и компилятор GCC.</p>
+    <div class="hero">
+        <div class="container">
+            <h1>MyOS</h1>
+            <p class="subtitle">Простая и понятная операционная система, созданная с нуля. Идеально для изучения, экспериментов и собственных проектов.</p>
+            <div class="price">$9.99</div>
+            <a href="https://github.com/maxfaktorovich-pixel/MyOS" class="btn">Скачать исходный код</a>
+        </div>
     </div>
+
+    <div class="section">
+        <div class="container">
+            <h2>Что умеет MyOS</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Интерактивная оболочка</h3>
+                    <p>Командная строка с поддержкой базовых команд: help, clear, echo, about, reboot.</p>
+                </div>
+                <div class="feature">
+                    <h3>Текстовый режим</h3>
+                    <p>Чёткий VGA-терминал 80×25 со скроллингом и поддержкой цветов.</p>
+                </div>
+                <div class="feature">
+                    <h3>Клавиатура</h3>
+                    <p>Полная поддержка ввода с клавиатуры, включая Backspace и Enter.</p>
+                </div>
+                <div class="feature">
+                    <h3>Открытый исходный код</h3>
+                    <p>Всё написано на C и ассемблере. Можно изучать, изменять и собирать самостоятельно.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="container">
+            <h2>Почему MyOS</h2>
+            <div class="features">
+                <div class="feature">
+                    <h3>Для обучения</h3>
+                    <p>Отличный старт для тех, кто хочет понять, как работает операционная система изнутри.</p>
+                </div>
+                <div class="feature">
+                    <h3>Лёгкая и быстрая</h3>
+                    <p>Минимальное ядро без лишнего. Запускается мгновенно в QEMU.</p>
+                </div>
+                <div class="feature">
+                    <h3>Постоянно развивается</h3>
+                    <p>Мы постепенно добавляем новые возможности: редактор, проводник, файловую систему и многое другое.</p>
+                </div>
+            </div>
+            <p class="note">Это ранняя версия 0.1. Полноценная ОС ещё в разработке.<br>
+            Для запуска нужен QEMU и компилятор GCC (или WSL / MSYS2).</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            MyOS © 2026. Учебный проект.<br>
+            <a href="https://github.com/maxfaktorovich-pixel/MyOS" style="color:#58a6ff;">GitHub</a>
+        </div>
+    </footer>
 </body>
 </html>
