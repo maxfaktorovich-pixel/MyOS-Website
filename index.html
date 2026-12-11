@@ -118,6 +118,16 @@
             color: #8b949e;
             font-size: 0.9em;
         }
+        #message {
+            margin-top: 20px;
+            padding: 15px;
+            background: #21262d;
+            border-radius: 8px;
+            display: none;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
     </style>
 </head>
 <body>
@@ -153,11 +163,13 @@
                 </div>
             </div>
 
-            <a href="https://github.com/maxfaktorovich-pixel/MyOS" class="btn">Скачать исходный код</a>
+            <button class="btn" onclick="handleDownload()">Скачать исходный код</button>
+            
+            <div id="message"></div>
             
             <p class="cards-note">
                 Принимаем все основные карты: Visa, Mastercard, Мир, American Express и другие.<br>
-                Оплата в любой валюте мира.
+                Оплата в любой валюте мира. (оплата скоро будет подключена)
             </p>
         </div>
     </div>
@@ -214,5 +226,15 @@
             <a href="https://github.com/maxfaktorovich-pixel/MyOS" style="color:#58a6ff;">GitHub</a>
         </div>
     </footer>
+
+    <script>
+        function handleDownload() {
+            const msg = document.getElementById('message');
+            msg.style.display = 'block';
+            msg.innerHTML = 'Сейчас MyOS распространяется бесплатно.<br><br>' +
+                '<a href="https://github.com/maxfaktorovich-pixel/MyOS" target="_blank" style="color:#58a6ff; font-weight:bold;">Перейти на GitHub и скачать код</a><br><br>' +
+                'Оплата картами будет подключена в следующих версиях.';
+        }
+    </script>
 </body>
 </html>
