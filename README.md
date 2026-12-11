@@ -1,2 +1,5 @@
-# MyOS-Website
-Landing page for MyOS - download the operating system
+# MyOS Website
+
+Простая лендинг-страница для MyOS.
+
+Открой `index.html` в браузере или включи GitHub Pages.
